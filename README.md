@@ -1,5 +1,6 @@
 # Phantom Macro Mk.1 Series
 > Project for Week 1 & 2 of Half Life
+
 > A modular, snap-together macropad with lateral pogo-pin bus interconnects.
 
 A macropad with HE keys so i can spam windows calculator :>. Joking aside, it'll be great for games that only requires a few keys and mouse to play.
