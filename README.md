@@ -1,7 +1,9 @@
 # Phantom Macro Mk.1 Pad Case
 > Project for Week 2 of Half Life
 
-A macropad case with pogo pins on both sides to connect to other macropads in [Phantom Macro Mk.1 Series](https://github.com/thephantom8768/Phantom-Macro-Mk.1-Series).
+**Case specifically for Phantom Macro Mk.1 Pad.**
+
+A macropad case with pogo connectors on both sides to connect to other macropads in [Phantom Macro Mk.1 Series](https://github.com/thephantom8768/Phantom-Macro-Mk.1-Series).
 
 - Chain modules side-by-side to expand your desktop workflow—from a compact macro-pad into a full fledge keyboard.
 
