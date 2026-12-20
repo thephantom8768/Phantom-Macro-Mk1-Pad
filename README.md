@@ -3,9 +3,9 @@
 
 A macropad case with pogo pins on both sides to connect to other macropads in [Phantom Macro Mk.1 Series](https://github.com/thephantom8768/Phantom-Macro-Mk.1-Series).
 
-Chain modules side-by-side to expand your desktop workflow—from a compact macro-pad into a full fledge keyboard.
+- Chain modules side-by-side to expand your desktop workflow—from a compact macro-pad into a full fledge keyboard.
 
-Easy maintenance/ removal with only 4 hex screws.
+- Easy maintenance/ removal with only 4 hex screws.
 
 ## Case
 
